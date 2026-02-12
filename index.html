@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flappy Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <!-- Start Menu -->
+    <div id="start-menu" class="menu">
+      <h1>Flappy Clone</h1>
+
+      <div id="user-section">
+        <label>Username:</label>
+        <input type="text" id="username-input" placeholder="Enter username" />
+        <button id="save-username-btn">Save Username</button>
+        <p id="current-username"></p>
+      </div>
+
+      <div id="stats-section">
+        <p>Total Coins: <span id="total-coins">0</span></p>
+        <p>Best Score: <span id="best-score">0</span></p>
+      </div>
+
+      <div id="menu-buttons">
+        <button id="play-btn">Play</button>
+        <button id="skins-btn">Skins</button>
+        <button id="store-btn">Store</button>
+        <button id="achievements-btn">Achievements</button>
+        <button id="leaderboard-btn">Leaderboard</button>
+      </div>
+    </div>
+
+    <!-- Skins Menu -->
+    <div id="skins-menu" class="menu hidden">
+      <h2>Skins</h2>
+      <p>Player Skin:</p>
+      <div id="player-skins">
+        <button class="player-skin-option" data-skin="default">Default</button>
+        <button class="player-skin-option" data-skin="red">Red</button>
+        <button class="player-skin-option" data-skin="blue">Blue</button>
+      </div>
+
+      <p>Upload Custom Player Skin:</p>
+      <input type="file" id="player-skin-upload" accept="image/*" />
+
+      <p>Pillar Skin:</p>
+      <div id="pillar-skins">
+        <button class="pillar-skin-option" data-skin="default">Default</button>
+        <button class="pillar-skin-option" data-skin="stone">Stone</button>
+        <button class="pillar-skin-option" data-skin="wood">Wood</button>
+      </div>
+
+      <button class="back-btn">Back</button>
+    </div>
+
+    <!-- Store Menu -->
+    <div id="store-menu" class="menu hidden">
+      <h2>Store</h2>
+      <p>Coins: <span id="store-coins">0</span></p>
+      <div id="store-items">
+        <!-- Simple example items -->
+        <div class="store-item">
+          <p>Gold Player Skin</p>
+          <p>Cost: 50</p>
+          <button class="buy-item-btn" data-item="gold-player" data-cost="50">
+            Buy
+          </button>
+        </div>
+        <div class="store-item">
+          <p>Marble Pillars</p>
+          <p>Cost: 40</p>
+          <button class="buy-item-btn" data-item="marble-pillars" data-cost="40">
+            Buy
+          </button>
+        </div>
+      </div>
+      <button class="back-btn">Back</button>
+    </div>
+
+    <!-- Achievements Menu (simple placeholder) -->
+    <div id="achievements-menu" class="menu hidden">
+      <h2>Achievements</h2>
+      <ul id="achievements-list">
+        <!-- Filled by JS -->
+      </ul>
+      <button class="back-btn">Back</button>
+    </div>
+
+    <!-- Leaderboard Menu -->
+    <div id="leaderboard-menu" class="menu hidden">
+      <h2>Global Leaderboard</h2>
+      <ol id="leaderboard-list">
+        <!-- Filled by JS -->
+      </ol>
+      <button class="back-btn">Back</button>
+    </div>
+
+    <!-- Game Canvas -->
+    <canvas id="game-canvas" width="400" height="600" class="hidden"></canvas>
+
+    <!-- In-game HUD -->
+    <div id="hud" class="hidden">
+      <p>Score: <span id="score-display">0</span></p>
+      <p>Coins: <span id="coins-display">0</span></p>
+    </div>
+  </div>
+
+  <!-- Firebase (for global leaderboard) -->
+  <!-- Replace with your Firebase SDK scripts and config -->
+  <!-- Example (v9 modular): -->
+  <script type="module" src="game.js"></script>
+</body>
+</html>
