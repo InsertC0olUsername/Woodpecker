@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#game-container {
+  position: relative;
+  width: 400px;
+  height: 600px;
+  background: #333;
+  border: 2px solid #555;
+  overflow: hidden;
+}
+
+.menu {
+  position: absolute;
+  inset: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #222;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  text-align: center;
+  margin: 0 0 10px 0;
+}
+
+#menu-buttons,
+#player-skins,
+#pillar-skins,
+#store-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+button {
+  padding: 8px 10px;
+  border: none;
+  background: #555;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #777;
+}
+
+#game-canvas {
+  background: #87ceeb;
+  display: block;
+}
+
+#hud {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.store-item {
+  border: 1px solid #555;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+#user-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#stats-section {
+  margin-top: 10px;
+}
